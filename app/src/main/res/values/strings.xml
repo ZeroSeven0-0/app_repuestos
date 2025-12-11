@@ -1,0 +1,56 @@
+<resources>
+    <!-- Textos por defecto generados por Android Studio -->
+    <string name="app_name">PruebaN2</string>
+    <string name="title_activity_crear_repuesto">CrearRepuesto</string>
+    <string name="title_activity_crear_sucursal">CrearSucursal</string>
+    <string name="title_activity_ingresar_producto">IngresarProducto</string>
+    <string name="title_activity_buscar_stock">BuscarStock</string>
+    <string name="title_activity_almacen_view_model">AlmacenViewModel</string>
+
+    <!-- Textos en Español para MainActivity -->
+    <string name="crear_repuesto">Crear repuesto</string>
+    <string name="crear_sucursal">Crear sucursal</string>
+    <string name="ingresar_producto">Ingresar producto a sucursal</string>
+    <string name="buscar_stock">Buscar stock de repuesto</string>
+
+    <!-- Textos para BuscarStockActivity -->
+    <string name="titulo_buscar_stock">Buscar Stock de Repuesto</string>
+    <string name="label_buscar_por_serie_nombre">Buscar por Serie o Nombre</string>
+    <string name="boton_buscar">Buscar</string>
+    <string name="texto_sin_resultados">No se encontraron resultados para \"%1$s\".</string>
+    <string name="info_repuesto">Repuesto: %1$s (Serie: %2$s)</string>
+    <string name="info_en_sucursal">En sucursal: %1$s</string>
+    <string name="info_direccion">Dirección: %1$s</string>
+    <string name="info_stock_disponible">Stock Disponible: %1$d</string>
+
+    <!-- Textos para CrearRepuestoActivity -->
+    <string name="titulo_nuevo_repuesto">Nuevo Repuesto</string>
+    <string name="label_id_repuesto">ID (número)</string>
+    <string name="label_serie">Serie</string>
+    <string name="label_descripcion">Descripción</string>
+    <string name="label_stock_inicial">Stock inicial</string>
+    <string name="boton_guardar_repuesto">Guardar Repuesto</string>
+    <string name="error_campos_incompletos">Por favor, complete todos los campos correctamente.</string>
+
+    <!-- Textos para CrearSucursalActivity -->
+    <string name="titulo_nueva_sucursal">Nueva Sucursal</string>
+    <string name="label_codigo_sucursal">Código</string>
+    <string name="label_nombre_sucursal">Nombre de la Sucursal</string>
+    <string name="label_direccion_sucursal">Dirección</string>
+    <string name="boton_guardar_sucursal">Guardar Sucursal</string>
+
+    <!-- Textos para IngresarProductoActivity -->
+    <string name="titulo_ingresar_stock">Ingresar Stock en Sucursal</string>
+    <string name="label_seleccionar_sucursal">Seleccione una sucursal</string>
+    <string name="label_sucursal">Sucursal</string>
+    <string name="label_seleccionar_repuesto">Seleccione un repuesto</string>
+    <string name="label_repuesto">Repuesto</string>
+    <string name="label_cantidad_ingresar">Cantidad a ingresar</string>
+    <string name="boton_agregar_actualizar">Agregar/Actualizar</string>
+    <string name="boton_eliminar_repuesto">Eliminar Repuesto</string>
+    <string name="toast_stock_actualizado">Stock actualizado</string>
+    <string name="toast_repuesto_eliminado">Repuesto eliminado de la sucursal</string>
+    <string name="toast_repuesto_no_encontrado">El repuesto no se encontró en la sucursal</string>
+    <string name="toast_seleccionar_todo">Seleccione sucursal y repuesto</string>
+
+</resources>

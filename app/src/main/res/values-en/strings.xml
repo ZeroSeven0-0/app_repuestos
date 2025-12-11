@@ -1,0 +1,59 @@
+<resources>
+    <!-- Los títulos de actividad no necesitan traducción aquí -->
+
+    <string name="app_name">PruebaN2</string>
+    <string name="title_activity_crear_repuesto">CreatePart</string>
+    <string name="title_activity_crear_sucursal">CreateBranch</string>
+    <string name="title_activity_ingresar_producto">AddProduct</string>
+    <string name="title_activity_buscar_stock">SearchStock</string>
+    <string name="title_activity_almacen_view_model">StoreViewModel</string>
+
+
+    <!-- Solo traducimos los textos que ve el usuario -->    <!-- Textos en Inglés para MainActivity -->
+    <string name="crear_repuesto">Create Spare Part</string>
+    <string name="crear_sucursal">Create Branch</string>
+    <string name="ingresar_producto">Add Product to Branch</string>
+    <string name="buscar_stock">Search Stock</string>
+
+
+    <!-- Textos para BuscarStockActivity -->
+    <string name="titulo_buscar_stock">Search Spare Part Stock</string>
+    <string name="label_buscar_por_serie_nombre">Search by Serial or Name</string>
+    <string name="boton_buscar">Search</string>
+    <string name="texto_sin_resultados">No results found for \"%1$s\".</string>
+    <string name="info_repuesto">Part: %1$s (Serial: %2$s)</string>
+    <string name="info_en_sucursal">At branch: %1$s</string>
+    <string name="info_direccion">Address: %1$s</string>
+    <string name="info_stock_disponible">Stock Available: %1$d</string>
+
+    <!-- Textos para CrearRepuestoActivity -->
+    <string name="titulo_nuevo_repuesto">New Spare Part</string>
+    <string name="label_id_repuesto">ID (number)</string>
+    <string name="label_serie">Serial</string>
+    <string name="label_descripcion">Description</string>
+    <string name="label_stock_inicial">Initial Stock</string>
+    <string name="boton_guardar_repuesto">Save Spare Part</string>
+    <string name="error_campos_incompletos">Please fill all fields correctly.</string>
+
+    <!-- Textos para CrearSucursalActivity -->
+    <string name="titulo_nueva_sucursal">New Branch</string>
+    <string name="label_codigo_sucursal">Code</string>
+    <string name="label_nombre_sucursal">Branch Name</string>
+    <string name="label_direccion_sucursal">Address</string>
+    <string name="boton_guardar_sucursal">Save Branch</string>
+
+    <!-- Textos para IngresarProductoActivity -->
+    <string name="titulo_ingresar_stock">Add Stock to Branch</string>
+    <string name="label_seleccionar_sucursal">Select a branch</string>
+    <string name="label_sucursal">Branch</string>
+    <string name="label_seleccionar_repuesto">Select a spare part</string>
+    <string name="label_repuesto">Spare Part</string>
+    <string name="label_cantidad_ingresar">Quantity to add</string>
+    <string name="boton_agregar_actualizar">Add/Update</string>
+    <string name="boton_eliminar_repuesto">Delete Part</string>
+    <string name="toast_stock_actualizado">Stock updated</string>
+    <string name="toast_repuesto_eliminado">Part removed from branch</string>
+    <string name="toast_repuesto_no_encontrado">Part not found in branch</string>
+    <string name="toast_seleccionar_todo">Select branch and part</string>
+
+</resources>

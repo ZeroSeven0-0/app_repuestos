@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PruebaN2">
+
+        <!-- ACTIVIDAD PRINCIPAL (PUNTO DE ENTRADA) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.PruebaN2">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- OTRAS ACTIVIDADES DE LA APP (CORREGIDAS) -->
+        <activity
+            android:name=".CrearRepuestoActivity"
+            android:exported="false"
+            android:label="@string/title_activity_crear_repuesto"
+            android:theme="@style/Theme.PruebaN2" />
+
+        <activity
+            android:name=".CrearSucursalActivity"
+            android:exported="false"
+            android:label="@string/title_activity_crear_sucursal"
+            android:theme="@style/Theme.PruebaN2" />
+
+        <activity
+            android:name=".IngresarProductoActivity"
+            android:exported="false"
+            android:label="@string/title_activity_ingresar_producto"
+            android:theme="@style/Theme.PruebaN2" />
+
+        <activity
+            android:name=".BuscarStockActivity"
+            android:exported="false"
+            android:label="@string/title_activity_buscar_stock"
+            android:theme="@style/Theme.PruebaN2" />
+
+        <!-- He eliminado las entradas para AlmacenViewModel, Dataclases y DosActivity2
+             porque no son Actividades que se puedan lanzar. -->
+
+    </application>
+
+</manifest>
